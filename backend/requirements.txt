@@ -1,0 +1,7 @@
+flask
+flask-cors
+mysql-connector-python
+requests
+schedule
+python-dotenv
+pytz
